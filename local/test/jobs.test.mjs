@@ -1,5 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { runInWorker, runProcess } from '../src/jobs.mjs';
 
 const job = (args, options) => runInWorker('../test/worker-fixture.mjs', args, { timeoutMs: 20_000, ...options });
@@ -32,4 +36,22 @@ test('runProcess liefert Code und stderr, fehlendes Programm ist ein Fehler', as
   const { code, stderr } = await runProcess(process.execPath, ['-e', 'console.error("x"); process.exit(3)'], { timeoutMs: 20_000 });
   assert.deepEqual([code, stderr.trim()], [3, 'x']);
   await assert.rejects(runProcess('/gibt/es/nicht', [], { timeoutMs: 1000 }), { code: 'ENOENT' });
+});
+
+// Chocolatey und Scoop legen für FFmpeg nur einen Starter ab, der das eigentliche Programm als eigenen Prozess ausführt.
+test('Abbruch beendet unter Windows auch den Prozess hinter einem Starter', { skip: process.platform !== 'win32' && 'nur Windows' }, async () => {
+  const folder = mkdtempSync(join(tmpdir(), 'ndl-starter-'));
+  const file = join(folder, 'pid');
+  const script = join(folder, 'lang.mjs');
+  writeFileSync(script, `import { writeFileSync } from 'node:fs'; writeFileSync(process.argv[2], String(process.pid)); setTimeout(() => {}, 15000);`);
+  const stop = new AbortController();
+  const run = runProcess(join(process.env.SystemRoot, 'System32', 'cmd.exe'), ['/d', '/c', process.execPath, script, file], { timeoutMs: 20_000, signal: stop.signal });
+  run.catch(() => {});
+  while (!existsSync(file) || !readFileSync(file, 'utf8')) await sleep(50);
+  const started = performance.now();
+  stop.abort();
+  await assert.rejects(run, { code: 'cancelled' });
+  assert.ok(performance.now() - started < 4000, 'endet sofort');
+  assert.throws(() => process.kill(Number(readFileSync(file, 'utf8')), 0), { code: 'ESRCH' });
+  rmSync(folder, { recursive: true, force: true, maxRetries: 5 });
 });

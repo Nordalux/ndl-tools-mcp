@@ -1,7 +1,7 @@
 // Führt Umwandlungen in eigenen Prozessen aus, mit Zeitgrenze und Abbruch.
 import { fork, spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { children } from './cleanup.mjs';
+import { children, killTree } from './cleanup.mjs';
 import { ToolError } from './errors.mjs';
 
 const MAX_PARALLEL = 2;
@@ -63,7 +63,7 @@ function supervise(child, timeoutMs, signal) {
   return new Promise((resolve, reject) => {
     children.add(child);
     let reason;
-    const stop = (error) => { reason ??= error; child.kill('SIGKILL'); };
+    const stop = (error) => { reason ??= error; killTree(child); };
     const abort = () => stop(cancelled());
     const timer = setTimeout(() => stop(new ToolError('timeout', 'Die Umwandlung hat zu lange gedauert und wurde abgebrochen.')), timeoutMs);
     signal?.addEventListener('abort', abort, { once: true });
