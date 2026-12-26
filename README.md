@@ -8,6 +8,13 @@ MCP server and API for the free tools on [tools.nordalux.de](https://tools.norda
 | `php/` | Online MCP server and API: text cleanup, QR codes and barcodes at `https://tools.nordalux.de/mcp` and `https://tools.nordalux.de/api/v1/` |
 | `shared/` | Rules and test cases that both parts use, so they give the same results |
 
+## Where to find it
+
+- [Setup and examples](https://tools.nordalux.de/mcp-server) (German)
+- [npm package](https://www.npmjs.com/package/@nordalux/tools-mcp) for the local server
+- [Glama](https://glama.ai/mcp/connectors/de.nordalux/tools) for the online server, with status and tool list
+- MCP Registry: `de.nordalux/tools`
+
 ## Tests
 
 ```sh
