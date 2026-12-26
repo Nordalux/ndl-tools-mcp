@@ -1,0 +1,6 @@
+{
+  "name": "ndl-tools-mcp-tests",
+  "private": true,
+  "type": "module",
+  "devDependencies": { "@playwright/test": "1.63.0", "zxing-wasm": "3.1.9" }
+}

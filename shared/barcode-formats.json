@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ean13",
+    "label": "EAN-13",
+    "kind": "number",
+    "length": 13,
+    "max": null,
+    "matrix": false,
+    "example": "952000000000",
+    "online": true
+  },
+  {
+    "id": "ean8",
+    "label": "EAN-8",
+    "kind": "number",
+    "length": 8,
+    "max": null,
+    "matrix": false,
+    "example": "9520000",
+    "online": true
+  },
+  {
+    "id": "ean2",
+    "label": "EAN-2",
+    "kind": "number",
+    "length": 2,
+    "max": null,
+    "matrix": false,
+    "example": "05",
+    "online": false
+  },
+  {
+    "id": "ean5",
+    "label": "EAN-5",
+    "kind": "number",
+    "length": 5,
+    "max": null,
+    "matrix": false,
+    "example": "51299",
+    "online": false
+  },
+  {
+    "id": "upca",
+    "label": "UPC-A",
+    "kind": "number",
+    "length": 12,
+    "max": null,
+    "matrix": false,
+    "example": "01234567890",
+    "online": true
+  },
+  {
+    "id": "upce",
+    "label": "UPC-E",
+    "kind": "number",
+    "length": 8,
+    "max": null,
+    "matrix": false,
+    "example": "0123456",
+    "online": true
+  },
+  {
+    "id": "isbn",
+    "label": "ISBN-13",
+    "kind": "number",
+    "length": 13,
+    "max": null,
+    "matrix": false,
+    "example": "978030640615",
+    "online": true
+  },
+  {
+    "id": "itf14",
+    "label": "ITF-14",
+    "kind": "number",
+    "length": 14,
+    "max": null,
+    "matrix": false,
+    "example": "1952000000000",
+    "online": true
+  },
+  {
+    "id": "gtin",
+    "label": "GTIN automatisch",
+    "kind": "gtin",
+    "length": null,
+    "max": null,
+    "matrix": false,
+    "example": "9520000000004",
+    "online": true
+  },
+  {
+    "id": "code128",
+    "label": "Code 128",
+    "kind": "text",
+    "length": null,
+    "max": 80,
+    "matrix": false,
+    "example": "NDL-ART-2026-001",
+    "online": true
+  },
+  {
+    "id": "code39",
+    "label": "Code 39",
+    "kind": "text",
+    "length": null,
+    "max": 40,
+    "matrix": false,
+    "example": "NDL-001",
+    "online": true
+  },
+  {
+    "id": "code93",
+    "label": "Code 93",
+    "kind": "text",
+    "length": null,
+    "max": 60,
+    "matrix": false,
+    "example": "NDL-001",
+    "online": true
+  },
+  {
+    "id": "interleaved2of5",
+    "label": "Interleaved 2 of 5",
+    "kind": "text",
+    "length": null,
+    "max": 80,
+    "matrix": false,
+    "example": "001234567890",
+    "online": true
+  },
+  {
+    "id": "gs1-128",
+    "label": "GS1-128",
+    "kind": "gs1",
+    "length": null,
+    "max": 100,
+    "matrix": false,
+    "example": "(01)09520000000004(10)LOT123",
+    "online": false
+  },
+  {
+    "id": "datamatrix",
+    "label": "Data Matrix",
+    "kind": "text",
+    "length": null,
+    "max": 500,
+    "matrix": true,
+    "example": "NDL-PART-001/SERIAL-2026",
+    "online": true
+  },
+  {
+    "id": "gs1datamatrix",
+    "label": "GS1 DataMatrix",
+    "kind": "gs1",
+    "length": null,
+    "max": 500,
+    "matrix": true,
+    "example": "(01)09520000000004(10)LOT123(21)SN001",
+    "online": false
+  },
+  {
+    "id": "qrcode",
+    "label": "QR-Code",
+    "kind": "text",
+    "length": null,
+    "max": 500,
+    "matrix": true,
+    "example": "https://nordalux.de",
+    "online": true
+  },
+  {
+    "id": "pdf417",
+    "label": "PDF417",
+    "kind": "text",
+    "length": null,
+    "max": 500,
+    "matrix": true,
+    "example": "NDL|ORDER:2026-001|ITEM:42",
+    "online": true
+  },
+  {
+    "id": "azteccode",
+    "label": "Aztec Code",
+    "kind": "text",
+    "length": null,
+    "max": 500,
+    "matrix": true,
+    "example": "NDL|REFERENCE:2026-001",
+    "online": true
+  }
+]

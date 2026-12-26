@@ -1,0 +1,3 @@
+# MCP and API for agents: own entry point, before the trailing slash redirect (a redirect would drop the POST body)
+RewriteRule ^mcp/?$ mcp-api.php [END]
+RewriteRule ^api/v1(/.*)?$ mcp-api.php [END]

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.nordalux/tools",
+  "title": "Nordalux Tools",
+  "description": "Free tools: text cleanup, QR codes and barcodes. Locally also image, audio and video conversion.",
+  "version": "0.1.0",
+  "websiteUrl": "https://tools.nordalux.de",
+  "repository": {
+    "url": "https://github.com/Nordalux/ndl-tools-mcp",
+    "source": "github",
+    "subfolder": "local"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tools.nordalux.de/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@nordalux/tools-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--allow",
+          "description": "Folder the server may read from and write to",
+          "format": "filepath",
+          "isRequired": true,
+          "isRepeated": true
+        }
+      ]
+    }
+  ]
+}

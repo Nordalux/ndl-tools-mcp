@@ -1,0 +1,70 @@
+--enable-protocol=data --enable-protocol=file
+--enable-swresample --enable-filter=aresample
+--enable-ffmpeg --enable-ffprobe
+--enable-filter=acompressor --enable-filter=adeclick --enable-filter=adeclip
+--enable-filter=aecho --enable-filter=afade --enable-filter=aformat
+--enable-filter=agate --enable-filter=alimiter --enable-filter=amix
+--enable-filter=apad --enable-filter=asettb --enable-filter=asplit
+--enable-filter=atempo --enable-filter=atrim --enable-filter=bandpass
+--enable-filter=bandreject --enable-filter=dynaudnorm --enable-filter=equalizer
+--enable-filter=loudnorm --enable-filter=pan --enable-filter=amix
+--enable-filter=volume --enable-filter=anull
+--enable-demuxer=ogg
+--enable-muxer=ogg
+--enable-decoder=pcm_s16le --enable-decoder=pcm_s24le
+--enable-demuxer=wav
+--enable-encoder=pcm_s16le --enable-encoder=pcm_s24le
+--enable-muxer=wav
+--enable-demuxer=mp3
+--enable-muxer=mp3
+--enable-demuxer=aiff
+--enable-decoder=pcm_s16be --enable-decoder=pcm_s24be
+--enable-decoder=pcm_f32be
+--enable-demuxer=mov
+--enable-muxer=avif
+--enable-muxer=f4v
+--enable-muxer=ipod
+--enable-muxer=ismv
+--enable-muxer=mov
+--enable-muxer=mp4
+--enable-muxer=tg2
+--enable-muxer=tgp
+--enable-demuxer=matroska
+--enable-demuxer=asf
+--enable-demuxer=aac
+--enable-demuxer=flac
+--enable-parser=opus
+--enable-libopus
+--enable-decoder=libopus
+--enable-bsf=opus_metadata
+--enable-encoder=libopus
+--enable-parser=vorbis
+--enable-libvorbis
+--enable-decoder=libvorbis
+--enable-encoder=libvorbis
+--enable-parser=flac
+--enable-decoder=flac
+--enable-encoder=flac
+--enable-muxer=flac
+--enable-muxer=adts
+--enable-parser=mpegaudio
+--enable-decoder=mp3
+--enable-libmp3lame
+--enable-encoder=libmp3lame
+--enable-parser=aac
+--enable-decoder=aac
+--enable-encoder=aac
+--enable-bsf=aac_adtstoasc
+--enable-decoder=wmav1
+--enable-decoder=wmav2
+--enable-decoder=pcm_s16le
+--enable-encoder=pcm_s16le
+--enable-decoder=pcm_s16be
+--enable-decoder=pcm_s24le
+--enable-decoder=pcm_s24be
+--enable-decoder=pcm_s32le
+--enable-decoder=pcm_s32be
+--enable-decoder=pcm_f32le
+--enable-decoder=pcm_f32be
+--enable-decoder=pcm_u8
+--host-cc=/tmp/nordalux-libav/hostcc/bin/hostcc

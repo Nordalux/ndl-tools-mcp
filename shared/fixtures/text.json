@@ -1,0 +1,446 @@
+[
+  {
+    "name": "U+200B Zero Width Space",
+    "input": "a\u200bb",
+    "output": "ab",
+    "found": {
+      "U+200B": 1
+    }
+  },
+  {
+    "name": "U+FEFF Byte Order Mark",
+    "input": "a\ufeffb",
+    "output": "ab",
+    "found": {
+      "U+FEFF": 1
+    }
+  },
+  {
+    "name": "U+00A0 Non-Breaking Space",
+    "input": "a\u00a0b",
+    "output": "a b",
+    "found": {
+      "U+00A0": 1
+    }
+  },
+  {
+    "name": "U+2000 En Quad",
+    "input": "a\u2000b",
+    "output": "a b",
+    "found": {
+      "U+2000": 1
+    }
+  },
+  {
+    "name": "U+2001 Em Quad",
+    "input": "a\u2001b",
+    "output": "a b",
+    "found": {
+      "U+2001": 1
+    }
+  },
+  {
+    "name": "U+2002 En Space",
+    "input": "a\u2002b",
+    "output": "a b",
+    "found": {
+      "U+2002": 1
+    }
+  },
+  {
+    "name": "U+2003 Em Space",
+    "input": "a\u2003b",
+    "output": "a b",
+    "found": {
+      "U+2003": 1
+    }
+  },
+  {
+    "name": "U+2004 Three-Per-Em Space",
+    "input": "a\u2004b",
+    "output": "a b",
+    "found": {
+      "U+2004": 1
+    }
+  },
+  {
+    "name": "U+2005 Four-Per-Em Space",
+    "input": "a\u2005b",
+    "output": "a b",
+    "found": {
+      "U+2005": 1
+    }
+  },
+  {
+    "name": "U+2006 Six-Per-Em Space",
+    "input": "a\u2006b",
+    "output": "a b",
+    "found": {
+      "U+2006": 1
+    }
+  },
+  {
+    "name": "U+2007 Figure Space",
+    "input": "a\u2007b",
+    "output": "a b",
+    "found": {
+      "U+2007": 1
+    }
+  },
+  {
+    "name": "U+2008 Punctuation Space",
+    "input": "a\u2008b",
+    "output": "a b",
+    "found": {
+      "U+2008": 1
+    }
+  },
+  {
+    "name": "U+2009 Thin Space",
+    "input": "a\u2009b",
+    "output": "a b",
+    "found": {
+      "U+2009": 1
+    }
+  },
+  {
+    "name": "U+200A Hair Space",
+    "input": "a\u200ab",
+    "output": "a b",
+    "found": {
+      "U+200A": 1
+    }
+  },
+  {
+    "name": "U+202F Narrow No-Break Space",
+    "input": "a\u202fb",
+    "output": "a b",
+    "found": {
+      "U+202F": 1
+    }
+  },
+  {
+    "name": "U+205F Medium Mathematical Space",
+    "input": "a\u205fb",
+    "output": "a b",
+    "found": {
+      "U+205F": 1
+    }
+  },
+  {
+    "name": "U+3000 Ideographic Space",
+    "input": "a\u3000b",
+    "output": "a b",
+    "found": {
+      "U+3000": 1
+    }
+  },
+  {
+    "name": "U+00AD Soft Hyphen",
+    "input": "a\u00adb",
+    "output": "ab",
+    "found": {
+      "U+00AD": 1
+    }
+  },
+  {
+    "name": "U+2028 Line Separator",
+    "input": "a\u2028b",
+    "output": "a\nb",
+    "found": {
+      "U+2028": 1
+    }
+  },
+  {
+    "name": "U+2029 Paragraph Separator",
+    "input": "a\u2029b",
+    "output": "a\n\nb",
+    "found": {
+      "U+2029": 1
+    }
+  },
+  {
+    "name": "U+2018 Left Single Quote",
+    "input": "a\u2018b",
+    "output": "a'b",
+    "found": {
+      "U+2018": 1
+    }
+  },
+  {
+    "name": "U+2019 Right Single Quote",
+    "input": "a\u2019b",
+    "output": "a'b",
+    "found": {
+      "U+2019": 1
+    }
+  },
+  {
+    "name": "U+201A Single Low-9 Quote",
+    "input": "a\u201ab",
+    "output": "a'b",
+    "found": {
+      "U+201A": 1
+    }
+  },
+  {
+    "name": "U+201C Left Double Quote",
+    "input": "a\u201cb",
+    "output": "a\"b",
+    "found": {
+      "U+201C": 1
+    }
+  },
+  {
+    "name": "U+201D Right Double Quote",
+    "input": "a\u201db",
+    "output": "a\"b",
+    "found": {
+      "U+201D": 1
+    }
+  },
+  {
+    "name": "U+201E Double Low-9 Quote",
+    "input": "a\u201eb",
+    "output": "a\"b",
+    "found": {
+      "U+201E": 1
+    }
+  },
+  {
+    "name": "U+2039 Single Left Angle Quote",
+    "input": "a\u2039b",
+    "output": "a'b",
+    "found": {
+      "U+2039": 1
+    }
+  },
+  {
+    "name": "U+203A Single Right Angle Quote",
+    "input": "a\u203ab",
+    "output": "a'b",
+    "found": {
+      "U+203A": 1
+    }
+  },
+  {
+    "name": "U+2010 Hyphen",
+    "input": "a\u2010b",
+    "output": "a-b",
+    "found": {
+      "U+2010": 1
+    }
+  },
+  {
+    "name": "U+2011 Non-Breaking Hyphen",
+    "input": "a\u2011b",
+    "output": "a-b",
+    "found": {
+      "U+2011": 1
+    }
+  },
+  {
+    "name": "U+2012 Figure Dash",
+    "input": "a\u2012b",
+    "output": "a-b",
+    "found": {
+      "U+2012": 1
+    }
+  },
+  {
+    "name": "U+2013 En Dash",
+    "input": "a\u2013b",
+    "output": "a-b",
+    "found": {
+      "U+2013": 1
+    }
+  },
+  {
+    "name": "U+2014 Em Dash",
+    "input": "a\u2014b",
+    "output": "a-b",
+    "found": {
+      "U+2014": 1
+    }
+  },
+  {
+    "name": "U+2015 Horizontal Bar",
+    "input": "a\u2015b",
+    "output": "a-b",
+    "found": {
+      "U+2015": 1
+    }
+  },
+  {
+    "name": "U+2026 Ellipsis",
+    "input": "a\u2026b",
+    "output": "a...b",
+    "found": {
+      "U+2026": 1
+    }
+  },
+  {
+    "name": "Abs\u00e4tze und Leerzeilen",
+    "input": "Eins\n\n\n\nZwei\n\nDrei\n",
+    "output": "Eins\n\nZwei\n\nDrei",
+    "found": {}
+  },
+  {
+    "name": "Leerzeilen mit Leerzeichen",
+    "input": "Eins\n \n \n\nZwei",
+    "output": "Eins\n \n \n\nZwei",
+    "found": {}
+  },
+  {
+    "name": "Windows-Zeilenenden",
+    "input": "Eins\r\n\r\n\r\nZwei\r\nDrei\rVier",
+    "output": "Eins\n\nZwei\nDrei\nVier",
+    "found": {}
+  },
+  {
+    "name": "Wagenr\u00fccklauf vor Zeilentrenner",
+    "input": "A\r\u2028B\r\u200b\nC",
+    "output": "A\n\nB\n\nC",
+    "found": {
+      "U+200B": 1,
+      "U+2028": 1
+    }
+  },
+  {
+    "name": "Tabulatoren und Mehrfach-Leerzeichen",
+    "input": "\tSpalte\t\tWert   Ende  ",
+    "output": "Spalte Wert Ende",
+    "found": {}
+  },
+  {
+    "name": "Typografie",
+    "input": "\u201eZitat\u201c \u2013 so\u2026 \u201ahalb\u2018 \u2014 \u2039a\u203a",
+    "output": "\"Zitat\" - so... 'halb' - 'a'",
+    "found": {
+      "U+2018": 1,
+      "U+201A": 1,
+      "U+201C": 1,
+      "U+201E": 1,
+      "U+2039": 1,
+      "U+203A": 1,
+      "U+2013": 1,
+      "U+2014": 1,
+      "U+2026": 1
+    }
+  },
+  {
+    "name": "Mehrere Funde",
+    "input": "\u200bA\u200bB\u00a0C\u00a0\u00a0D\ufeff",
+    "output": "AB C D",
+    "found": {
+      "U+200B": 2,
+      "U+FEFF": 1,
+      "U+00A0": 3
+    }
+  },
+  {
+    "name": "Zeilentrenner",
+    "input": "A\u2028\u2028B\u2029\u2029C",
+    "output": "A\n\nB\n\nC",
+    "found": {
+      "U+2028": 2,
+      "U+2029": 2
+    }
+  },
+  {
+    "name": "data-Attribut",
+    "input": "<p data-id=\"1\" class=\"x\">Text</p>",
+    "output": "<p class=\"x\">Text</p>",
+    "found": {
+      "HTML:data-*": 1
+    }
+  },
+  {
+    "name": "mehrere data-Attribute",
+    "input": "<p  data-id=\"1\"\n DATA-Foo_bar-2=\"a b\" >Text data-=\"x\" data-a='y'</p>",
+    "output": "<p>Text data-=\"x\" data-a='y'</p>",
+    "found": {
+      "HTML:data-*": 2
+    }
+  },
+  {
+    "name": "data-Attribut mit typografischen Anf\u00fchrungszeichen",
+    "input": "<p data-id=\u201c1\u201d>Text</p>",
+    "output": "<p>Text</p>",
+    "found": {
+      "U+201C": 1,
+      "U+201D": 1,
+      "HTML:data-*": 1
+    }
+  },
+  {
+    "name": "data-Attribut nicht geschlossen",
+    "input": "data-a=\"offen data-b",
+    "output": "data-a=\"offen data-b",
+    "found": {}
+  },
+  {
+    "name": "data im Wort",
+    "input": "Metadata-id=\"1\" data-data-x=\"2\" data-x data-y=\"3\"",
+    "output": "Meta data-x",
+    "found": {
+      "HTML:data-*": 3
+    }
+  },
+  {
+    "name": "data mit Sonderbuchstaben",
+    "input": "data-\u017f=\"1\" data-\u212a=\"2\" data-\u00e4=\"3\"",
+    "output": "data-\u017f=\"1\" data-\u212a=\"2\" data-\u00e4=\"3\"",
+    "found": {}
+  },
+  {
+    "name": "Leerraum vor gr\u00f6\u00dfer als",
+    "input": "a >b \n > c\u00a0>d",
+    "output": "a>b> c>d",
+    "found": {
+      "U+00A0": 1
+    }
+  },
+  {
+    "name": "Leerraum-Sonderf\u00e4lle",
+    "input": "\u000b a\f>b\u1680> \u0085>c\u180e>d\u200d>\u000b",
+    "output": "a>b> \u0085>c\u180e>d\u200d>",
+    "found": {}
+  },
+  {
+    "name": "R\u00e4nder",
+    "input": "\u1680\f\u0085Text\u0085\u1680",
+    "output": "\u0085Text\u0085",
+    "found": {}
+  },
+  {
+    "name": "Emoji mit ZWJ",
+    "input": "\ud83d\udc69\u200d\ud83d\udcbb \u00e4\u00f6\u00fc\u00df \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67",
+    "output": "\ud83d\udc69\u200d\ud83d\udcbb \u00e4\u00f6\u00fc\u00df \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67",
+    "found": {}
+  },
+  {
+    "name": "Zusammengesetzte Zeichen",
+    "input": "a\u0308 e\u0301 n\u0303",
+    "output": "a\u0308 e\u0301 n\u0303",
+    "found": {}
+  },
+  {
+    "name": "Richtungszeichen und Joiner bleiben",
+    "input": "a\u200cb\u200ec\u202ad\u202ce\u2060f",
+    "output": "a\u200cb\u200ec\u202ad\u202ce\u2060f",
+    "found": {}
+  },
+  {
+    "name": "Unauff\u00e4lliger Text",
+    "input": "Ganz normaler Text.",
+    "output": "Ganz normaler Text.",
+    "found": {}
+  },
+  {
+    "name": "Leerer Text",
+    "input": "",
+    "output": "",
+    "found": {}
+  }
+]

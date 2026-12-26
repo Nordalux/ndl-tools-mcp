@@ -1,0 +1,9 @@
+php/mcp-api/vendor/
+php/mcp-api/data/*
+!php/mcp-api/data/.gitkeep
+node_modules/
+Upload-*/
+php/.phpunit.cache/
+php/mcp-api/shared/
+dist/
+local/shared/

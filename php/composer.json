@@ -1,0 +1,18 @@
+{
+    "name": "nordalux/tools-api",
+    "description": "MCP- und API-Endpunkt für tools.nordalux.de",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4.1",
+        "mcp/sdk": "0.10.0",
+        "nyholm/psr7": "^1.8",
+        "nyholm/psr7-server": "^1.1",
+        "tecnickcom/tc-lib-barcode": "2.18.1",
+        "rowbot/url": "^4"
+    },
+    "autoload": { "psr-4": { "Nordalux\\ToolsApi\\": "mcp-api/src/" } },
+    "config": { "vendor-dir": "mcp-api/vendor", "platform": { "php": "8.4.1" }, "allow-plugins": { "php-http/discovery": false } },
+    "require-dev": {
+        "phpunit/phpunit": "^13.5"
+    }
+}

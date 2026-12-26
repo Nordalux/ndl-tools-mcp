@@ -1,0 +1,2042 @@
+[
+ {
+  "format": "ean13",
+  "input": "952000000000",
+  "result": {
+   "format": "ean13",
+   "number": "9520000000004",
+   "text": "9520000000004",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean13",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "952000000000\n",
+  "result": {
+   "format": "ean13",
+   "number": "9520000000004",
+   "text": "9520000000004",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean13",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "1\u00a02\u20283",
+  "error": "EAN-13: 12 Stellen ohne oder 13 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "ean13",
+  "input": "9520000000004",
+  "result": {
+   "format": "ean13",
+   "number": "9520000000004",
+   "text": "9520000000004",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean13",
+  "input": "9520000000005",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 4. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "ean13",
+  "input": "95200000000",
+  "error": "EAN-13: 12 Stellen ohne oder 13 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "ean13",
+  "input": "95200000000041",
+  "error": "EAN-13: 12 Stellen ohne oder 13 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "ean13",
+  "input": " 952 0000000004\t",
+  "result": {
+   "format": "ean13",
+   "number": "9520000000004",
+   "text": "9520000000004",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean13",
+  "input": "952-0000000004",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "\uff14\uff10\uff10\uff16\uff13\uff18\uff11\uff13\uff13\uff13\uff19\uff13",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean8",
+  "input": "9520000",
+  "result": {
+   "format": "ean8",
+   "number": "95200002",
+   "text": "95200002",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean8",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean8",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean8",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean8",
+  "input": "9520000\n",
+  "result": {
+   "format": "ean8",
+   "number": "95200002",
+   "text": "95200002",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean8",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean8",
+  "input": "1\u00a02\u20283",
+  "error": "EAN-8: 7 Stellen ohne oder 8 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "ean8",
+  "input": "95200002",
+  "result": {
+   "format": "ean8",
+   "number": "95200002",
+   "text": "95200002",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean8",
+  "input": "95200003",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 2. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "ean8",
+  "input": "952000",
+  "error": "EAN-8: 7 Stellen ohne oder 8 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "ean8",
+  "input": "952000021",
+  "error": "EAN-8: 7 Stellen ohne oder 8 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "ean8",
+  "input": " 952 00002\t",
+  "result": {
+   "format": "ean8",
+   "number": "95200002",
+   "text": "95200002",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean8",
+  "input": "952-00002",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean8",
+  "input": "\uff14\uff10\uff10\uff16\uff13\uff18\uff11\uff13\uff13\uff13\uff19\uff13",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean2",
+  "input": "05",
+  "result": {
+   "format": "ean2",
+   "number": "05",
+   "text": "05",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean2",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean2",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean2",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean2",
+  "input": "05\n",
+  "result": {
+   "format": "ean2",
+   "number": "05",
+   "text": "05",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean2",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean2",
+  "input": "1\u00a02\u20283",
+  "error": "EAN-2 ben\u00f6tigt genau 2 Ziffern."
+ },
+ {
+  "format": "ean5",
+  "input": "51299",
+  "result": {
+   "format": "ean5",
+   "number": "51299",
+   "text": "51299",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean5",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean5",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean5",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean5",
+  "input": "51299\n",
+  "result": {
+   "format": "ean5",
+   "number": "51299",
+   "text": "51299",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean5",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean5",
+  "input": "1\u00a02\u20283",
+  "error": "EAN-5 ben\u00f6tigt genau 5 Ziffern."
+ },
+ {
+  "format": "upca",
+  "input": "01234567890",
+  "result": {
+   "format": "upca",
+   "number": "012345678905",
+   "text": "012345678905",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upca",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upca",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upca",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upca",
+  "input": "01234567890\n",
+  "result": {
+   "format": "upca",
+   "number": "012345678905",
+   "text": "012345678905",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upca",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upca",
+  "input": "1\u00a02\u20283",
+  "error": "UPC-A: 11 Stellen ohne oder 12 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "upca",
+  "input": "012345678905",
+  "result": {
+   "format": "upca",
+   "number": "012345678905",
+   "text": "012345678905",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "upca",
+  "input": "012345678906",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 5. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upca",
+  "input": "0123456789",
+  "error": "UPC-A: 11 Stellen ohne oder 12 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "upca",
+  "input": "0123456789051",
+  "error": "UPC-A: 11 Stellen ohne oder 12 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "upca",
+  "input": " 012 345678905\t",
+  "result": {
+   "format": "upca",
+   "number": "012345678905",
+   "text": "012345678905",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "upca",
+  "input": "012-345678905",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upca",
+  "input": "\uff14\uff10\uff10\uff16\uff13\uff18\uff11\uff13\uff13\uff13\uff19\uff13",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upce",
+  "input": "0123456",
+  "result": {
+   "format": "upce",
+   "number": "01234565",
+   "text": "01234565",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upce",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upce",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upce",
+  "input": "0123456\n",
+  "result": {
+   "format": "upce",
+   "number": "01234565",
+   "text": "01234565",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upce",
+  "input": "1\u00a02\u20283",
+  "error": "UPC-E: 7 Stellen ohne oder 8 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "upce",
+  "input": "01234565",
+  "result": {
+   "format": "upce",
+   "number": "01234565",
+   "text": "01234565",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234566",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 5. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "012345",
+  "error": "UPC-E: 7 Stellen ohne oder 8 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "upce",
+  "input": "012345651",
+  "error": "UPC-E: 7 Stellen ohne oder 8 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "upce",
+  "input": " 012 34565\t",
+  "result": {
+   "format": "upce",
+   "number": "01234565",
+   "text": "01234565",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "012-34565",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "upce",
+  "input": "\uff14\uff10\uff10\uff16\uff13\uff18\uff11\uff13\uff13\uff13\uff19\uff13",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "isbn",
+  "input": "978030640615",
+  "result": {
+   "format": "ean13",
+   "number": "9780306406157",
+   "text": "9780306406157",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "isbn",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein (ISBN-Bindestriche sind erlaubt)."
+ },
+ {
+  "format": "isbn",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein (ISBN-Bindestriche sind erlaubt)."
+ },
+ {
+  "format": "isbn",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein (ISBN-Bindestriche sind erlaubt)."
+ },
+ {
+  "format": "isbn",
+  "input": "978030640615\n",
+  "result": {
+   "format": "ean13",
+   "number": "9780306406157",
+   "text": "9780306406157",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "isbn",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein (ISBN-Bindestriche sind erlaubt)."
+ },
+ {
+  "format": "isbn",
+  "input": "1\u00a02\u20283",
+  "error": "ISBN-13: 12 Stellen ohne oder 13 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "isbn",
+  "input": "9780306406157",
+  "result": {
+   "format": "ean13",
+   "number": "9780306406157",
+   "text": "9780306406157",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "isbn",
+  "input": "9780306406158",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 7. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "isbn",
+  "input": "97803064061",
+  "error": "ISBN-13: 12 Stellen ohne oder 13 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "isbn",
+  "input": "97803064061571",
+  "error": "ISBN-13: 12 Stellen ohne oder 13 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "isbn",
+  "input": " 978 0306406157\t",
+  "result": {
+   "format": "ean13",
+   "number": "9780306406157",
+   "text": "9780306406157",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "isbn",
+  "input": "978-0306406157",
+  "result": {
+   "format": "ean13",
+   "number": "9780306406157",
+   "text": "9780306406157",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "isbn",
+  "input": "\uff14\uff10\uff10\uff16\uff13\uff18\uff11\uff13\uff13\uff13\uff19\uff13",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein (ISBN-Bindestriche sind erlaubt)."
+ },
+ {
+  "format": "itf14",
+  "input": "1952000000000",
+  "result": {
+   "format": "itf14",
+   "number": "19520000000001",
+   "text": "19520000000001",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "itf14",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "itf14",
+  "input": "",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "itf14",
+  "input": "   ",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "itf14",
+  "input": "1952000000000\n",
+  "result": {
+   "format": "itf14",
+   "number": "19520000000001",
+   "text": "19520000000001",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "itf14",
+  "input": "\ud83d\ude00",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "itf14",
+  "input": "1\u00a02\u20283",
+  "error": "ITF-14: 13 Stellen ohne oder 14 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "itf14",
+  "input": "19520000000001",
+  "result": {
+   "format": "itf14",
+   "number": "19520000000001",
+   "text": "19520000000001",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "itf14",
+  "input": "19520000000002",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 1. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "itf14",
+  "input": "195200000000",
+  "error": "ITF-14: 13 Stellen ohne oder 14 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "itf14",
+  "input": "195200000000011",
+  "error": "ITF-14: 13 Stellen ohne oder 14 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "itf14",
+  "input": " 195 20000000001\t",
+  "result": {
+   "format": "itf14",
+   "number": "19520000000001",
+   "text": "19520000000001",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "itf14",
+  "input": "195-20000000001",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "itf14",
+  "input": "\uff14\uff10\uff10\uff16\uff13\uff18\uff11\uff13\uff13\uff13\uff19\uff13",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "gtin",
+  "input": "9520000000004",
+  "result": {
+   "format": "ean13",
+   "number": "9520000000004",
+   "text": "9520000000004",
+   "added": false,
+   "detected": "EAN-13"
+  }
+ },
+ {
+  "format": "gtin",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "GTIN ben\u00f6tigt 8, 12, 13 oder 14 Ziffern inklusive Pr\u00fcfziffer."
+ },
+ {
+  "format": "gtin",
+  "input": "",
+  "error": "GTIN ben\u00f6tigt 8, 12, 13 oder 14 Ziffern inklusive Pr\u00fcfziffer."
+ },
+ {
+  "format": "gtin",
+  "input": "   ",
+  "error": "GTIN ben\u00f6tigt 8, 12, 13 oder 14 Ziffern inklusive Pr\u00fcfziffer."
+ },
+ {
+  "format": "gtin",
+  "input": "9520000000004\n",
+  "result": {
+   "format": "ean13",
+   "number": "9520000000004",
+   "text": "9520000000004",
+   "added": false,
+   "detected": "EAN-13"
+  }
+ },
+ {
+  "format": "gtin",
+  "input": "\ud83d\ude00",
+  "error": "GTIN ben\u00f6tigt 8, 12, 13 oder 14 Ziffern inklusive Pr\u00fcfziffer."
+ },
+ {
+  "format": "gtin",
+  "input": "1\u00a02\u20283",
+  "error": "GTIN ben\u00f6tigt 8, 12, 13 oder 14 Ziffern inklusive Pr\u00fcfziffer."
+ },
+ {
+  "format": "code128",
+  "input": "NDL-ART-2026-001",
+  "result": {
+   "format": "code128",
+   "number": "NDL-ART-2026-001",
+   "text": "NDL-ART-2026-001",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code128",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code128",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "code128",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "code128",
+  "input": "NDL-ART-2026-001\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code128",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code128",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code128",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "result": {
+   "format": "code128",
+   "number": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code128",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "Code 128: maximal 80 Zeichen in diesem Tool."
+ },
+ {
+  "format": "code128",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code128",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "Code 128: maximal 80 Zeichen in diesem Tool."
+ },
+ {
+  "format": "code39",
+  "input": "NDL-001",
+  "result": {
+   "format": "code39",
+   "number": "NDL-001",
+   "text": "NDL-001",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code39",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code39",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "code39",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "code39",
+  "input": "NDL-001\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code39",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code39",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code39",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "result": {
+   "format": "code39",
+   "number": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code39",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "Code 39: maximal 40 Zeichen in diesem Tool."
+ },
+ {
+  "format": "code39",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code39",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "Code 39: maximal 40 Zeichen in diesem Tool."
+ },
+ {
+  "format": "code93",
+  "input": "NDL-001",
+  "result": {
+   "format": "code93",
+   "number": "NDL-001",
+   "text": "NDL-001",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code93",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code93",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "code93",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "code93",
+  "input": "NDL-001\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code93",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code93",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code93",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "result": {
+   "format": "code93",
+   "number": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code93",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "Code 93: maximal 60 Zeichen in diesem Tool."
+ },
+ {
+  "format": "code93",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code93",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "Code 93: maximal 60 Zeichen in diesem Tool."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "001234567890",
+  "result": {
+   "format": "interleaved2of5",
+   "number": "001234567890",
+   "text": "001234567890",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "001234567890\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+  "result": {
+   "format": "interleaved2of5",
+   "number": "11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+   "text": "11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "Interleaved 2 of 5: maximal 80 Zeichen in diesem Tool."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "Interleaved 2 of 5: maximal 80 Zeichen in diesem Tool."
+ },
+ {
+  "format": "gs1-128",
+  "input": "(01)09520000000004(10)LOT123",
+  "result": {
+   "format": "gs1-128",
+   "number": "(01)09520000000004(10)LOT123",
+   "text": "(01)09520000000004(10)LOT123",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "gs1-128",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1-128",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "gs1-128",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "gs1-128",
+  "input": "(01)09520000000004(10)LOT123\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1-128",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1-128",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1-128",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "GS1-Daten beginnen mit einem Bezeichner in Klammern, z. B. (01)09520000000004."
+ },
+ {
+  "format": "gs1-128",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "GS1-128: maximal 100 Zeichen in diesem Tool."
+ },
+ {
+  "format": "gs1-128",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1-128",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "GS1-128: maximal 100 Zeichen in diesem Tool."
+ },
+ {
+  "format": "datamatrix",
+  "input": "NDL-PART-001/SERIAL-2026",
+  "result": {
+   "format": "datamatrix",
+   "number": "NDL-PART-001/SERIAL-2026",
+   "text": "NDL-PART-001/SERIAL-2026",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "datamatrix",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "datamatrix",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "datamatrix",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "datamatrix",
+  "input": "NDL-PART-001/SERIAL-2026\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "datamatrix",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "datamatrix",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "datamatrix",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "result": {
+   "format": "datamatrix",
+   "number": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "datamatrix",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "Data Matrix: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "datamatrix",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "datamatrix",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "Data Matrix: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "(01)09520000000004(10)LOT123(21)SN001",
+  "result": {
+   "format": "gs1datamatrix",
+   "number": "(01)09520000000004(10)LOT123(21)SN001",
+   "text": "(01)09520000000004(10)LOT123(21)SN001",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "(01)09520000000004(10)LOT123(21)SN001\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "GS1-Daten beginnen mit einem Bezeichner in Klammern, z. B. (01)09520000000004."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "GS1 DataMatrix: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "gs1datamatrix",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "GS1 DataMatrix: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "qrcode",
+  "input": "https://nordalux.de",
+  "result": {
+   "format": "qrcode",
+   "number": "https://nordalux.de",
+   "text": "https://nordalux.de",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "qrcode",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "qrcode",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "qrcode",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "qrcode",
+  "input": "https://nordalux.de\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "qrcode",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "qrcode",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "qrcode",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "result": {
+   "format": "qrcode",
+   "number": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "qrcode",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "QR-Code: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "qrcode",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "qrcode",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "QR-Code: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "pdf417",
+  "input": "NDL|ORDER:2026-001|ITEM:42",
+  "result": {
+   "format": "pdf417",
+   "number": "NDL|ORDER:2026-001|ITEM:42",
+   "text": "NDL|ORDER:2026-001|ITEM:42",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "pdf417",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "pdf417",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "pdf417",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "pdf417",
+  "input": "NDL|ORDER:2026-001|ITEM:42\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "pdf417",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "pdf417",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "pdf417",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "result": {
+   "format": "pdf417",
+   "number": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "pdf417",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "PDF417: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "pdf417",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "pdf417",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "PDF417: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "azteccode",
+  "input": "NDL|REFERENCE:2026-001",
+  "result": {
+   "format": "azteccode",
+   "number": "NDL|REFERENCE:2026-001",
+   "text": "NDL|REFERENCE:2026-001",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "azteccode",
+  "input": "Gr\u00f6\u00dfe",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "azteccode",
+  "input": "",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "azteccode",
+  "input": "   ",
+  "error": "Bitte gib einen Inhalt ein."
+ },
+ {
+  "format": "azteccode",
+  "input": "NDL|REFERENCE:2026-001\n",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "azteccode",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "azteccode",
+  "input": "1\u00a02\u20283",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "azteccode",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "result": {
+   "format": "azteccode",
+   "number": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "azteccode",
+  "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "error": "Aztec Code: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "azteccode",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "azteccode",
+  "input": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00a",
+  "error": "Aztec Code: maximal 500 Zeichen in diesem Tool."
+ },
+ {
+  "format": "ean13",
+  "input": "400638133393",
+  "result": {
+   "format": "ean13",
+   "number": "4006381333931",
+   "text": "4006381333931",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean13",
+  "input": "4006381333932",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 1. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "ean13",
+  "input": "<script>",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "4e11",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "-1",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean13",
+  "input": "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669\u0660\u0661",
+  "error": "Bitte gib ausschlie\u00dflich Ziffern ein."
+ },
+ {
+  "format": "ean8",
+  "input": "9638507",
+  "result": {
+   "format": "ean8",
+   "number": "96385074",
+   "text": "96385074",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "ean8",
+  "input": "123",
+  "error": "EAN-8: 7 Stellen ohne oder 8 Stellen mit Pr\u00fcfziffer eingeben."
+ },
+ {
+  "format": "upca",
+  "input": "03600029145",
+  "result": {
+   "format": "upca",
+   "number": "036000291452",
+   "text": "036000291452",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upca",
+  "input": "000000000000",
+  "result": {
+   "format": "upca",
+   "number": "000000000000",
+   "text": "000000000000",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "0425261",
+  "result": {
+   "format": "upce",
+   "number": "04252614",
+   "text": "04252614",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "2425261",
+  "error": "UPC-E muss mit dem Nummernsystem 0 oder 1 beginnen."
+ },
+ {
+  "format": "upce",
+  "input": "9425261",
+  "error": "UPC-E muss mit dem Nummernsystem 0 oder 1 beginnen."
+ },
+ {
+  "format": "upce",
+  "input": "0123450",
+  "result": {
+   "format": "upce",
+   "number": "01234505",
+   "text": "01234505",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234506",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 5. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123451",
+  "result": {
+   "format": "upce",
+   "number": "01234514",
+   "text": "01234514",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234515",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 4. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123452",
+  "result": {
+   "format": "upce",
+   "number": "01234523",
+   "text": "01234523",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234524",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 3. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123453",
+  "result": {
+   "format": "upce",
+   "number": "01234531",
+   "text": "01234531",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234532",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 1. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123454",
+  "result": {
+   "format": "upce",
+   "number": "01234543",
+   "text": "01234543",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234544",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 3. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123455",
+  "result": {
+   "format": "upce",
+   "number": "01234558",
+   "text": "01234558",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234559",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 8. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123456",
+  "result": {
+   "format": "upce",
+   "number": "01234565",
+   "text": "01234565",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234566",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 5. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123457",
+  "result": {
+   "format": "upce",
+   "number": "01234572",
+   "text": "01234572",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234573",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 2. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123458",
+  "result": {
+   "format": "upce",
+   "number": "01234589",
+   "text": "01234589",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234580",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 9. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "0123459",
+  "result": {
+   "format": "upce",
+   "number": "01234596",
+   "text": "01234596",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "01234597",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 6. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123450",
+  "result": {
+   "format": "upce",
+   "number": "11234502",
+   "text": "11234502",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234503",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 2. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123451",
+  "result": {
+   "format": "upce",
+   "number": "11234511",
+   "text": "11234511",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234512",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 1. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123452",
+  "result": {
+   "format": "upce",
+   "number": "11234520",
+   "text": "11234520",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234521",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 0. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123453",
+  "result": {
+   "format": "upce",
+   "number": "11234538",
+   "text": "11234538",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234539",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 8. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123454",
+  "result": {
+   "format": "upce",
+   "number": "11234540",
+   "text": "11234540",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234541",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 0. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123455",
+  "result": {
+   "format": "upce",
+   "number": "11234555",
+   "text": "11234555",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234556",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 5. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123456",
+  "result": {
+   "format": "upce",
+   "number": "11234562",
+   "text": "11234562",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234563",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 2. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123457",
+  "result": {
+   "format": "upce",
+   "number": "11234579",
+   "text": "11234579",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234570",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 9. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123458",
+  "result": {
+   "format": "upce",
+   "number": "11234586",
+   "text": "11234586",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234587",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 6. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "upce",
+  "input": "1123459",
+  "result": {
+   "format": "upce",
+   "number": "11234593",
+   "text": "11234593",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "upce",
+  "input": "11234594",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 3. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "isbn",
+  "input": "978-0-306-40615-7",
+  "result": {
+   "format": "ean13",
+   "number": "9780306406157",
+   "text": "9780306406157",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "isbn",
+  "input": "979-0-000-00000",
+  "result": {
+   "format": "ean13",
+   "number": "9790000000001",
+   "text": "9790000000001",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "isbn",
+  "input": "4006381333931",
+  "error": "ISBN-13 muss mit 978 oder 979 beginnen."
+ },
+ {
+  "format": "isbn",
+  "input": "978 0 306 40615 7",
+  "result": {
+   "format": "ean13",
+   "number": "9780306406157",
+   "text": "9780306406157",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "itf14",
+  "input": "1001234500001",
+  "result": {
+   "format": "itf14",
+   "number": "10012345000017",
+   "text": "10012345000017",
+   "added": true,
+   "detected": null
+  }
+ },
+ {
+  "format": "itf14",
+  "input": "10012345000018",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 7. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "gtin",
+  "input": "96385074",
+  "result": {
+   "format": "ean8",
+   "number": "96385074",
+   "text": "96385074",
+   "added": false,
+   "detected": "EAN-8"
+  }
+ },
+ {
+  "format": "gtin",
+  "input": "036000291452",
+  "result": {
+   "format": "upca",
+   "number": "036000291452",
+   "text": "036000291452",
+   "added": false,
+   "detected": "UPC-A"
+  }
+ },
+ {
+  "format": "gtin",
+  "input": "4006381333931",
+  "result": {
+   "format": "ean13",
+   "number": "4006381333931",
+   "text": "4006381333931",
+   "added": false,
+   "detected": "EAN-13"
+  }
+ },
+ {
+  "format": "gtin",
+  "input": "10012345000017",
+  "result": {
+   "format": "itf14",
+   "number": "10012345000017",
+   "text": "10012345000017",
+   "added": false,
+   "detected": "ITF-14"
+  }
+ },
+ {
+  "format": "gtin",
+  "input": "1234567",
+  "error": "GTIN ben\u00f6tigt 8, 12, 13 oder 14 Ziffern inklusive Pr\u00fcfziffer."
+ },
+ {
+  "format": "gtin",
+  "input": "4006381333932",
+  "error": "Falsche Pr\u00fcfziffer: Erwartet wird 1. Bitte pr\u00fcfe deine Artikelnummer."
+ },
+ {
+  "format": "gtin",
+  "input": "4006 3813 33931",
+  "result": {
+   "format": "ean13",
+   "number": "4006381333931",
+   "text": "4006381333931",
+   "added": false,
+   "detected": "EAN-13"
+  }
+ },
+ {
+  "format": "gtin",
+  "input": "4006-381333931",
+  "error": "GTIN ben\u00f6tigt 8, 12, 13 oder 14 Ziffern inklusive Pr\u00fcfziffer."
+ },
+ {
+  "format": "code128",
+  "input": " Abc 001 ",
+  "result": {
+   "format": "code128",
+   "number": " Abc 001 ",
+   "text": " Abc 001 ",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code128",
+  "input": "\u00e4",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code128",
+  "input": "a\tb",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "code128",
+  "input": "~}|{",
+  "result": {
+   "format": "code128",
+   "number": "~}|{",
+   "text": "~}|{",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code39",
+  "input": "lowercase",
+  "error": "Code 39: nur A\u2013Z, Ziffern, Leerzeichen und - . $ / + % verwenden."
+ },
+ {
+  "format": "code39",
+  "input": "*ABC*",
+  "error": "Code 39: nur A\u2013Z, Ziffern, Leerzeichen und - . $ / + % verwenden."
+ },
+ {
+  "format": "code39",
+  "input": "A-. $/+%9",
+  "result": {
+   "format": "code39",
+   "number": "A-. $/+%9",
+   "text": "A-. $/+%9",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "code39",
+  "input": "#",
+  "error": "Code 39: nur A\u2013Z, Ziffern, Leerzeichen und - . $ / + % verwenden."
+ },
+ {
+  "format": "code93",
+  "input": "*ABC*",
+  "error": "Code 93: nur A\u2013Z, Ziffern, Leerzeichen und - . $ / + % verwenden."
+ },
+ {
+  "format": "code93",
+  "input": "A-. $/+%9",
+  "result": {
+   "format": "code93",
+   "number": "A-. $/+%9",
+   "text": "A-. $/+%9",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "0012",
+  "result": {
+   "format": "interleaved2of5",
+   "number": "0012",
+   "text": "0012",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "123",
+  "error": "Interleaved 2 of 5 ben\u00f6tigt eine gerade Anzahl von Ziffern."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": "12a4",
+  "error": "Interleaved 2 of 5 ben\u00f6tigt eine gerade Anzahl von Ziffern."
+ },
+ {
+  "format": "interleaved2of5",
+  "input": " 12 ",
+  "error": "Interleaved 2 of 5 ben\u00f6tigt eine gerade Anzahl von Ziffern."
+ },
+ {
+  "format": "datamatrix",
+  "input": "\ud83d\ude00",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "datamatrix",
+  "input": "\"<&>'",
+  "result": {
+   "format": "datamatrix",
+   "number": "\"<&>'",
+   "text": "\"<&>'",
+   "added": false,
+   "detected": null
+  }
+ },
+ {
+  "format": "qrcode",
+  "input": "a\nb",
+  "error": "Dieses Format unterst\u00fctzt hier druckbare ASCII-Zeichen. Bitte keine Umlaute, Emojis oder Zeilenumbr\u00fcche verwenden."
+ },
+ {
+  "format": "qrcode",
+  "input": "https://nordalux.de/?a=1&b=2",
+  "result": {
+   "format": "qrcode",
+   "number": "https://nordalux.de/?a=1&b=2",
+   "text": "https://nordalux.de/?a=1&b=2",
+   "added": false,
+   "detected": null
+  }
+ }
+]

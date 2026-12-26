@@ -1,0 +1,548 @@
+[
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://nordalux.de"
+  },
+  "content": "https://nordalux.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "nordalux.de"
+  },
+  "content": "https://nordalux.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "  nordalux.de/shop  "
+  },
+  "content": "https://nordalux.de/shop"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "HTTP://Nordalux.DE:80/A/../b?x=1&y=\u00e4#t \u00f6"
+  },
+  "content": "http://nordalux.de/b?x=1&y=%C3%A4#t%20%C3%B6"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://nordalux.de:443"
+  },
+  "content": "https://nordalux.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://nordalux.de:8443/x"
+  },
+  "content": "https://nordalux.de:8443/x"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://b\u00fccher.de/gr\u00f6\u00dfe"
+  },
+  "content": "https://xn--bcher-kva.de/gr%C3%B6%C3%9Fe"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://xn--bcher-kva.de"
+  },
+  "content": "https://xn--bcher-kva.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a.de/\u00fc?q=a b|c\"<>"
+  },
+  "content": "https://a.de/%C3%BC?q=a%20b|c%22%3C%3E"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a.de/%C3%BC%zz"
+  },
+  "content": "https://a.de/%C3%BC%zz"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://user:pass@a.de/"
+  },
+  "content": "https://user:pass@a.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a.de\\b"
+  },
+  "content": "https://a.de/b"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://1.2.3.4"
+  },
+  "content": "https://1.2.3.4/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://127.1"
+  },
+  "content": "https://127.0.0.1/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://[::1]/"
+  },
+  "error": "Bitte eine g\u00fcltige Website-Adresse eingeben."
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "localhost"
+  },
+  "error": "Bitte eine g\u00fcltige Website-Adresse eingeben."
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "mailto:a@b.de"
+  },
+  "content": "https://mailto:a@b.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "javascript:alert(1)"
+  },
+  "error": "Failed to construct 'URL': Invalid URL"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://"
+  },
+  "error": "Failed to construct 'URL': Invalid URL"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a b.de"
+  },
+  "content": "https://a%20b.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a.de/\u200b"
+  },
+  "content": "https://a.de/%E2%80%8B"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://\u00df.de"
+  },
+  "content": "https://xn--zca.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a.de/?a='x'"
+  },
+  "content": "https://a.de/?a=%27x%27"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a..de"
+  },
+  "content": "https://a..de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a.de."
+  },
+  "content": "https://a.de./"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "ftp://a.de"
+  },
+  "error": "Bitte eine g\u00fcltige Website-Adresse eingeben."
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://a.de:99999"
+  },
+  "error": "Failed to construct 'URL': Invalid URL"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "https://\ud83d\ude00.de"
+  },
+  "content": "https://xn--e28h.de/"
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": ""
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ },
+ {
+  "type": "url",
+  "fields": {
+   "url": "   "
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ },
+ {
+  "type": "text",
+  "fields": {
+   "text": "Hallo Welt"
+  },
+  "content": "Hallo Welt"
+ },
+ {
+  "type": "text",
+  "fields": {
+   "text": " R\u00e4nder "
+  },
+  "content": " R\u00e4nder "
+ },
+ {
+  "type": "text",
+  "fields": {
+   "text": "Zeile 1\nZeile 2"
+  },
+  "content": "Zeile 1\nZeile 2"
+ },
+ {
+  "type": "text",
+  "fields": {
+   "text": "Emoji \ud83d\ude00\ud83d\udc69\u200d\ud83d\udcbb"
+  },
+  "content": "Emoji \ud83d\ude00\ud83d\udc69\u200d\ud83d\udcbb"
+ },
+ {
+  "type": "text",
+  "fields": {
+   "text": "\"<&>'"
+  },
+  "content": "\"<&>'"
+ },
+ {
+  "type": "text",
+  "fields": {
+   "text": ""
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ },
+ {
+  "type": "text",
+  "fields": {
+   "text": " "
+  },
+  "content": " "
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "hallo@beispiel.de"
+  },
+  "content": "mailto:hallo@beispiel.de"
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": " hallo@beispiel.de ",
+   "subject": "Guten Tag",
+   "body": "Zeile 1\nZeile 2 & mehr + ~*'()!-._"
+  },
+  "content": "mailto:hallo@beispiel.de?subject=Guten+Tag&body=Zeile+1%0AZeile+2+%26+mehr+%2B+%7E*%27%28%29%21-._"
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a+b@beispiel.de",
+   "subject": "Gr\u00f6\u00dfe \ud83d\ude00"
+  },
+  "content": "mailto:a+b@beispiel.de?subject=Gr%C3%B6%C3%9Fe+%F0%9F%98%80"
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a@beispiel.de",
+   "body": "nur Text"
+  },
+  "content": "mailto:a@beispiel.de?body=nur+Text"
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a@b"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a b@c.de"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a@b\u00fccher.de"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "\u00e4@b.de"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a@-b.de"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a@b..de"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a@b_c.de"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a?x=1&y@b.de"
+  },
+  "content": "mailto:a?x=1&y@b.de"
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": ""
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a@b@c.de"
+  },
+  "error": "Bitte eine g\u00fcltige E-Mail-Adresse eingeben."
+ },
+ {
+  "type": "email",
+  "fields": {
+   "address": "a..b@c.de"
+  },
+  "content": "mailto:a..b@c.de"
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "+49 123 456789"
+  },
+  "content": "tel:+49123456789"
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "(030) 12-34.56"
+  },
+  "content": "tel:030123456"
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "110"
+  },
+  "content": "tel:110"
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "12"
+  },
+  "error": "Bitte eine g\u00fcltige Telefonnummer eingeben."
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "+49abc"
+  },
+  "error": "Bitte eine g\u00fcltige Telefonnummer eingeben."
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": ""
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "11111111111111111111"
+  },
+  "content": "tel:11111111111111111111"
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "111111111111111111111"
+  },
+  "error": "Bitte eine g\u00fcltige Telefonnummer eingeben."
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "++49123"
+  },
+  "error": "Bitte eine g\u00fcltige Telefonnummer eingeben."
+ },
+ {
+  "type": "phone",
+  "fields": {
+   "number": "\u00a0+49123"
+  },
+  "content": "tel:+49123"
+ },
+ {
+  "type": "whatsapp",
+  "fields": {
+   "number": "+49 123 456789"
+  },
+  "content": "https://wa.me/49123456789"
+ },
+ {
+  "type": "whatsapp",
+  "fields": {
+   "number": "49123456789",
+   "message": "Hallo & \u201eTsch\u00fcss\u201c (a) *b* 'c'!~\n\ud83d\ude00"
+  },
+  "content": "https://wa.me/49123456789?text=Hallo%20%26%20%E2%80%9ETsch%C3%BCss%E2%80%9C%20(a)%20*b*%20'c'!~%0A%F0%9F%98%80"
+ },
+ {
+  "type": "whatsapp",
+  "fields": {
+   "number": "12345"
+  },
+  "error": "Bitte eine WhatsApp-Nummer mit L\u00e4ndervorwahl eingeben."
+ },
+ {
+  "type": "whatsapp",
+  "fields": {
+   "number": "1111111111111111"
+  },
+  "error": "Bitte eine WhatsApp-Nummer mit L\u00e4ndervorwahl eingeben."
+ },
+ {
+  "type": "whatsapp",
+  "fields": {
+   "number": "abc"
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ },
+ {
+  "type": "whatsapp",
+  "fields": {
+   "number": ""
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ },
+ {
+  "type": "wifi",
+  "fields": {
+   "ssid": "B\u00fcro",
+   "security": "WPA",
+   "password": "geheim123"
+  },
+  "content": "WIFI:T:WPA;S:B\u00fcro;P:geheim123;H:false;;"
+ },
+ {
+  "type": "wifi",
+  "fields": {
+   "ssid": "a;b\"c,d:e\\f",
+   "security": "WPA",
+   "password": "p;w\"x,y:z\\"
+  },
+  "content": "WIFI:T:WPA;S:a\\;b\\\"c\\,d\\:e\\\\f;P:p\\;w\\\"x\\,y\\:z\\\\;H:false;;"
+ },
+ {
+  "type": "wifi",
+  "fields": {
+   "ssid": "Gast",
+   "security": "nopass",
+   "password": "egal",
+   "hidden": true
+  },
+  "content": "WIFI:T:nopass;S:Gast;P:;H:true;;"
+ },
+ {
+  "type": "wifi",
+  "fields": {
+   "ssid": "Alt",
+   "security": "WEP",
+   "password": "12345",
+   "hidden": true
+  },
+  "content": "WIFI:T:WEP;S:Alt;P:12345;H:true;;"
+ },
+ {
+  "type": "wifi",
+  "fields": {
+   "ssid": " Rand ",
+   "security": "WPA",
+   "password": " x "
+  },
+  "content": "WIFI:T:WPA;S: Rand ;P: x ;H:false;;"
+ },
+ {
+  "type": "wifi",
+  "fields": {
+   "ssid": "Ohne",
+   "security": "WPA",
+   "password": ""
+  },
+  "error": "Bitte das WLAN-Passwort eingeben."
+ },
+ {
+  "type": "wifi",
+  "fields": {
+   "ssid": "",
+   "security": "WPA",
+   "password": "x"
+  },
+  "error": "Gib einen Inhalt ein, um den QR-Code zu erstellen."
+ }
+]

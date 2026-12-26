@@ -1,0 +1,212 @@
+[
+  {
+    "code": "U+200B",
+    "name": "Zero Width Space",
+    "category": "zero_width",
+    "replace": ""
+  },
+  {
+    "code": "U+FEFF",
+    "name": "Byte Order Mark",
+    "category": "zero_width",
+    "replace": ""
+  },
+  {
+    "code": "U+00A0",
+    "name": "Non-Breaking Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2000",
+    "name": "En Quad",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2001",
+    "name": "Em Quad",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2002",
+    "name": "En Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2003",
+    "name": "Em Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2004",
+    "name": "Three-Per-Em Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2005",
+    "name": "Four-Per-Em Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2006",
+    "name": "Six-Per-Em Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2007",
+    "name": "Figure Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2008",
+    "name": "Punctuation Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+2009",
+    "name": "Thin Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+200A",
+    "name": "Hair Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+202F",
+    "name": "Narrow No-Break Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+205F",
+    "name": "Medium Mathematical Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+3000",
+    "name": "Ideographic Space",
+    "category": "special_spaces",
+    "replace": " "
+  },
+  {
+    "code": "U+00AD",
+    "name": "Soft Hyphen",
+    "category": "control",
+    "replace": ""
+  },
+  {
+    "code": "U+2028",
+    "name": "Line Separator",
+    "category": "control",
+    "replace": "\n"
+  },
+  {
+    "code": "U+2029",
+    "name": "Paragraph Separator",
+    "category": "control",
+    "replace": "\n\n"
+  },
+  {
+    "code": "U+2018",
+    "name": "Left Single Quote",
+    "category": "typography",
+    "replace": "'"
+  },
+  {
+    "code": "U+2019",
+    "name": "Right Single Quote",
+    "category": "typography",
+    "replace": "'"
+  },
+  {
+    "code": "U+201A",
+    "name": "Single Low-9 Quote",
+    "category": "typography",
+    "replace": "'"
+  },
+  {
+    "code": "U+201C",
+    "name": "Left Double Quote",
+    "category": "typography",
+    "replace": "\""
+  },
+  {
+    "code": "U+201D",
+    "name": "Right Double Quote",
+    "category": "typography",
+    "replace": "\""
+  },
+  {
+    "code": "U+201E",
+    "name": "Double Low-9 Quote",
+    "category": "typography",
+    "replace": "\""
+  },
+  {
+    "code": "U+2039",
+    "name": "Single Left Angle Quote",
+    "category": "typography",
+    "replace": "'"
+  },
+  {
+    "code": "U+203A",
+    "name": "Single Right Angle Quote",
+    "category": "typography",
+    "replace": "'"
+  },
+  {
+    "code": "U+2010",
+    "name": "Hyphen",
+    "category": "typography",
+    "replace": "-"
+  },
+  {
+    "code": "U+2011",
+    "name": "Non-Breaking Hyphen",
+    "category": "typography",
+    "replace": "-"
+  },
+  {
+    "code": "U+2012",
+    "name": "Figure Dash",
+    "category": "typography",
+    "replace": "-"
+  },
+  {
+    "code": "U+2013",
+    "name": "En Dash",
+    "category": "typography",
+    "replace": "-"
+  },
+  {
+    "code": "U+2014",
+    "name": "Em Dash",
+    "category": "typography",
+    "replace": "-"
+  },
+  {
+    "code": "U+2015",
+    "name": "Horizontal Bar",
+    "category": "typography",
+    "replace": "-"
+  },
+  {
+    "code": "U+2026",
+    "name": "Ellipsis",
+    "category": "typography",
+    "replace": "..."
+  }
+]

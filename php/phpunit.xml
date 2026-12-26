@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="tests/bootstrap.php" colors="false" failOnWarning="true" failOnDeprecation="true" failOnNotice="true" cacheDirectory=".phpunit.cache">
+    <!-- Ohne JIT fallen Suchmuster mit quadratischer Laufzeit im Tempotest auf. -->
+    <php><ini name="pcre.jit" value="0"/></php>
+    <testsuites>
+        <testsuite name="php"><directory>tests</directory></testsuite>
+    </testsuites>
+</phpunit>

@@ -1,0 +1,57 @@
+{
+  "name": "@nordalux/tools-mcp",
+  "mcpName": "de.nordalux/tools",
+  "version": "0.1.0",
+  "description": "Local MCP server for the free Nordalux tools: text cleanup, QR codes, barcodes, image, audio and video conversion. Files stay on your computer.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "tools-mcp": "bin/tools-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "shared",
+    "vendor",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "shared": "node scripts/copy-shared.mjs",
+    "prepack": "npm run shared",
+    "pretest": "npm run shared",
+    "test": "node --test --test-timeout=120000 \"test/*.test.mjs\""
+  },
+  "homepage": "https://tools.nordalux.de",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nordalux/ndl-tools-mcp.git",
+    "directory": "local"
+  },
+  "bugs": "https://github.com/Nordalux/ndl-tools-mcp/issues",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "qr-code",
+    "barcode",
+    "image-converter",
+    "audio-converter",
+    "video-converter",
+    "webp",
+    "ffmpeg"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@imagemagick/magick-wasm": "0.0.43",
+    "@modelcontextprotocol/server": "2.6.0",
+    "bwip-js": "4.11.4",
+    "upng-js": "2.1.0"
+  },
+  "devDependencies": {
+    "zxing-wasm": "3.1.9"
+  }
+}
