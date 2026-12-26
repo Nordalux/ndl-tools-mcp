@@ -57,16 +57,11 @@ test('gepacktes Paket läuft in einem leeren Ordner und enthält nur, was hinein
   }
 });
 
-// Bei der Registry steht zuerst nur der Online-Server (server.json). Sobald das Paket bei npm liegt, folgt server-mit-paket.json als neue Version.
-test('Namen und Versionen der Registry-Einträge passen zum Paket', () => {
+test('Registry-Eintrag passt zum Paket', () => {
   const json = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
-  const pack = json('../package.json'), online = json('../../server.json'), full = json('../../docs/server-mit-paket.json');
-  for (const server of [online, full]) {
-    assert.equal(server.name, pack.mcpName);
-    assert.ok(server.description.length <= 100);
-    assert.equal(server.remotes[0].url, 'https://tools.nordalux.de/mcp');
-  }
-  assert.equal(online.packages, undefined);
-  assert.deepEqual([full.packages[0].version, full.packages[0].identifier], [pack.version, pack.name]);
-  assert.notEqual(full.version, online.version);
+  const pack = json('../package.json'), server = json('../../server.json');
+  assert.equal(server.name, pack.mcpName);
+  assert.ok(server.description.length <= 100);
+  assert.equal(server.remotes[0].url, 'https://tools.nordalux.de/mcp');
+  assert.deepEqual([server.packages[0].version, server.packages[0].identifier], [pack.version, pack.name]);
 });
