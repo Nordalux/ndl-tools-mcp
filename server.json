@@ -3,7 +3,7 @@
   "name": "de.nordalux/tools",
   "title": "Nordalux Tools",
   "description": "Free tools: text cleanup, QR codes and barcodes. Locally also image, audio and video conversion.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://tools.nordalux.de",
   "repository": {
     "url": "https://github.com/Nordalux/ndl-tools-mcp",
@@ -21,7 +21,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@nordalux/tools-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

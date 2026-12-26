@@ -27,12 +27,12 @@ foreach (['0', '1'] as $system) {
     }
 }
 $add('code128 80 Zeichen', 'code128', str_pad('Abc ~}|{ 001', 80, 'x9'));
-foreach (['datamatrix', 'pdf417', 'azteccode', 'qrcode'] as $format) {
+foreach (['datamatrix', 'pdf417', 'azteccode'] as $format) {
     $add("$format 500 Zeichen", $format, str_repeat('~a1B ', 100));
 }
 $content = new QrContent();
 foreach (['M', 'Q', 'H'] as $level) {
-    foreach ([['wifi', ['ssid' => 'Büro;"1"', 'password' => 'a\\b:c,ä']], ['text', ['text' => 'Größe 😀👩‍💻']], ['email', ['address' => 'a@b.de', 'subject' => 'Guten Tag']]] as [$type, $fields]) {
+    foreach ([['wifi', ['ssid' => 'Büro;"1"', 'password' => 'a\\b:c,ä']], ['text', ['text' => 'Größe 😀👩‍💻']], ['email', ['address' => 'a@b.de', 'subject' => 'Guten Tag']], ['text', ['text' => str_repeat('~a1B ', 100)]]] as [$type, $fields]) {
         $text = $content->build($type, $fields);
         $out[] = ['name' => "qr $type $level", 'format' => 'qrcode', 'text' => $text, 'symbol' => $text, 'svg' => $renderer->render('qrcode', $text, $level)];
     }

@@ -19,7 +19,6 @@ The code of this package is MIT licensed, see `LICENSE`. It contains and uses th
 
 **Source code:** The complete corresponding source, including patches and build script, is available as `nordalux-audio-libav-source-6.10.9.0.tar` (31 MB):
 
-- https://github.com/Nordalux/ndl-tools-mcp/releases/tag/v0.1.0
 - https://tools.nordalux.de/assets/audio-converter/licenses/source/nordalux-audio-libav-source-6.10.9.0.tar
 
 `vendor/libav/BUILD-INFO.md` and `vendor/libav/nordalux-audio.ffmpeg-config.txt` describe how it was built.

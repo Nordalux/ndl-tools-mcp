@@ -35,11 +35,17 @@ final class SvgTest extends TestCase
 
         preg_match_all('/M(\d+) (\d+)h(\d+)v(\d+)h-\3z/', (string) $xml->path['d'], $m);
         self::assertSame((string) $xml->path['d'], implode('', $m[0]));
-        $quiet = $code['format'] === 'qrcode' ? 4 : 10;
+        $quiet = 10;
         self::assertGreaterThanOrEqual($quiet, min(array_map(intval(...), $m[1])));
         self::assertGreaterThanOrEqual($quiet, min(array_map(intval(...), $m[2])));
         self::assertLessThanOrEqual($width - $quiet, max(array_map(static fn ($x, $w) => $x + $w, $m[1], $m[3])));
         self::assertLessThanOrEqual($height - $quiet, max(array_map(static fn ($y, $h) => $y + $h, $m[2], $m[4])));
+    }
+
+    public function testQrCodeHasFourModulesQuietZone(): void
+    {
+        preg_match_all('/M(\d+) (\d+)h/', (new SvgRenderer())->render('qrcode', 'https://nordalux.de'), $m);
+        self::assertSame([4, 4], [min(array_map(intval(...), $m[1])), min(array_map(intval(...), $m[2]))]);
     }
 
     public function testLongPdf417StaysSmall(): void

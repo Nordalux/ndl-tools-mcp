@@ -8,7 +8,7 @@ export const outputFields = {
   size: integer('Largest PNG width in pixels. The image uses the largest whole module width that fits, so it is usually narrower; very long contents can be wider. The result states the actual size.', 256, 2048, 1024),
   output_dir: { ...OUTPUT_DIR, description: `${OUTPUT_DIR.description} With svg the file is only saved if this is set.` },
 };
-export const level = string('Error correction, QR codes only. Higher levels survive more damage but hold less.', { enum: ['M', 'Q', 'H'], default: 'M' });
+export const level = string('Error correction. Higher levels survive more damage but hold less.', { enum: ['M', 'Q', 'H'], default: 'M' });
 
 export function drawSvg(options) {
   return draw(() => bwip.toSVG({ ...settings(options), scale: 1 }));

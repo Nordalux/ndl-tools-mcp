@@ -1,7 +1,7 @@
 // Barcodes nach den Regeln der Webseite (core.js im EAN- und Barcode-Generator), mit denselben Meldungen.
 import { readFileSync } from 'node:fs';
 import { ToolError } from './errors.mjs';
-import { drawSvg, level, output, outputFields } from './render.mjs';
+import { drawSvg, output, outputFields } from './render.mjs';
 import { flag, object, SOURCE, string, TYPE_ERROR } from './schema.mjs';
 
 const FORMATS = Object.fromEntries(JSON.parse(readFileSync(new URL('../shared/barcode-formats.json', import.meta.url), 'utf8')).map((f) => [f.id, f]));
@@ -69,12 +69,11 @@ function fail(message) {
   throw new ToolError('invalid_barcode', message);
 }
 
-function options(code, { level: eclevel = 'M', show_text: showText = true } = {}) {
+function options(code, { show_text: showText = true } = {}) {
   return {
     bcid: code.format,
     text: code.text,
     includetext: showText && !FORMATS[code.format].matrix,
-    ...(code.format === 'qrcode' && { eclevel }),
     // Die Prüfzeichen C und K gehören bei Code 93 dazu, ohne sie lehnen Scanner den Code ab. Der Webseite fehlen sie.
     ...(code.format === 'code93' && { includecheck: true }),
     // 9 Module statt 12 wie auf der Webseite: beides erlaubt GS1, verbreitete Decoder lesen Zusätze aber nur bis 10.
@@ -120,9 +119,9 @@ export const barcodeTools = [
   },
   {
     name: 'barcode_create',
-    description: 'Creates a barcode or 2D code as SVG or PNG: EAN, UPC, ISBN, ITF-14, Code 128/39/93, Interleaved 2 of 5, GS1-128, Data Matrix, GS1 DataMatrix, QR, PDF417 or Aztec. It does not assign official GTINs; those come from GS1.',
+    description: 'Creates a barcode or 2D code as SVG or PNG: EAN, UPC, ISBN, ITF-14, Code 128/39/93, Interleaved 2 of 5, GS1-128, Data Matrix, GS1 DataMatrix, PDF417 or Aztec. For QR codes use qr_create. It does not assign official GTINs; those come from GS1.',
     inputSchema: object({
-      format, value, level,
+      format, value,
       addon: string('Supplement with 2 or 5 digits next to EAN-13, ISBN, UPC-A or UPC-E, e.g. an issue number or price.'),
       show_text: flag('Print the content below the bars. Not available for 2D codes.', true),
       ...outputFields,

@@ -22,7 +22,7 @@ barcode('code128 80 Zeichen', { format: 'code128', value: 'Abc ~}|{ 001'.padEnd(
 barcode('code128 mit Steuerzeichen der Bibliothek', { format: 'code128', value: 'a^FNC1b^065 %d \\101' });
 barcode('code93 60 Zeichen', { format: 'code93', value: 'A-. $/+%9'.padEnd(60, 'Z7') });
 barcode('gs1-128 lang', { format: 'gs1-128', value: '(01)09520000000004(10)ABCDEFGHIJ1234567890(21)abcdefghij1234567890(17)261231' });
-for (const format of ['datamatrix', 'pdf417', 'azteccode', 'qrcode']) barcode(`${format} 500 Zeichen`, { format, value: '~a1B '.repeat(100) });
+for (const format of ['datamatrix', 'pdf417', 'azteccode']) barcode(`${format} 500 Zeichen`, { format, value: '~a1B '.repeat(100) });
 for (const level of ['M', 'Q', 'H']) {
   qr(`wifi ${level}`, { type: 'wifi', ssid: 'Büro;"1"', password: 'a\\b:c,ä', level });
   qr(`text ${level}`, { type: 'text', text: 'Größe 😀👩\u200d💻', level });

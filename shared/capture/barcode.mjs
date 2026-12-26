@@ -6,7 +6,8 @@ const web = process.env.WEB_ROOT || new URL('../../../nordalux_tools_web/', impo
 const core = createRequire(import.meta.url)(`${web}/public/assets/ean-generator/core.js`);
 const LOCAL = ['ean2', 'ean5', 'gs1-128', 'gs1datamatrix'];
 
-const formats = Object.entries(core.formats).map(([id, f]) => ({
+// QR-Codes erstellt nur qr_create. Sonst hätten Agenten zwei Werkzeuge für dasselbe.
+const formats = Object.entries(core.formats).filter(([id]) => id !== 'qrcode').map(([id, f]) => ({
   id, label: f.label, kind: f.kind ?? (id === 'gtin' ? 'gtin' : 'number'), length: f.length ?? null, max: f.max ?? null, matrix: !!f.matrix, example: f.example, online: !LOCAL.includes(id),
 }));
 writeFileSync(new URL('../barcode-formats.json', import.meta.url), JSON.stringify(formats, null, 2) + '\n');
@@ -35,7 +36,6 @@ add('code39', 'lowercase', '*ABC*', 'A-. $/+%9', '#');
 add('code93', '*ABC*', 'A-. $/+%9');
 add('interleaved2of5', '0012', '123', '12a4', ' 12 ');
 add('datamatrix', '😀', '"<&>\'');
-add('qrcode', 'a\nb', 'https://nordalux.de/?a=1&b=2');
 
 const fixtures = cases.map(([format, input]) => {
   try {

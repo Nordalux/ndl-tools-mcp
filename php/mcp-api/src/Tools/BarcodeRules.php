@@ -35,7 +35,7 @@ final class BarcodeRules
     /** @return array{format:string,number:string,text:string,check_digit_added:bool,detected:?string,symbol:string} */
     public function prepare(string $format, mixed $value, mixed $addon = null): array
     {
-        $spec = $this->formats[$format] ?? throw new ToolError('unknown_format', 'Bitte wähle ein unterstütztes Format: ' . implode(', ', $this->onlineFormats()) . '.');
+        $spec = $this->formats[$format] ?? throw new ToolError('unknown_format', 'Bitte wähle ein unterstütztes Format: ' . implode(', ', $this->onlineFormats()) . '. QR-Codes erstellt qr_create (API: /api/v1/qr).');
         if (!$spec['online']) {
             throw new ToolError('format_local_only', "{$spec['label']} gibt es online nicht. " . $this->local->hint('/ean-generator'));
         }

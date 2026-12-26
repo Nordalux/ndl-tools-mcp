@@ -122,6 +122,21 @@ final class KernelTest extends TestCase
         }
     }
 
+    public function testOnlyQrCreateOffersQrCodes(): void
+    {
+        $tools = array_column(self::json($this->send('POST', '/mcp', self::MCP_BODY, ['MCP-Protocol-Version' => '2025-11-25']))['result']['tools'], null, 'name');
+        foreach (['barcode_validate', 'barcode_create'] as $name) {
+            self::assertNotContains('qrcode', $tools[$name]['inputSchema']['properties']['format']['enum'], $name);
+            self::assertArrayNotHasKey('level', $tools[$name]['inputSchema']['properties'], $name);
+        }
+        self::assertStringContainsString('use qr_create', $tools['barcode_create']['description']);
+        foreach (['/barcode', '/barcode/validate'] as $route) {
+            $response = $this->post($route, ['format' => 'qrcode', 'value' => 'a']);
+            self::assertSame(400, $response->getStatusCode());
+            self::assertStringContainsString('qr_create', self::json($response)['error']['message']);
+        }
+    }
+
     public function testMcpToolErrorIsGerman(): void
     {
         $result = $this->mcpCall('barcode_create', ['format' => 'ean13', 'value' => '4006381333932'])['result'];

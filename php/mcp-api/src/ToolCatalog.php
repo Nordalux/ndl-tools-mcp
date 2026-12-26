@@ -47,7 +47,7 @@ final class ToolCatalog
         $rules = new BarcodeRules($local);
         $format = $string('Barcode type. "gtin" detects EAN-8, UPC-A, EAN-13 or ITF-14 by length; "isbn" yields an EAN-13.', ['enum' => $rules->onlineFormats()]);
         $value = $string('Content as a string so that leading zeros survive. For EAN, UPC, ISBN and ITF-14 the check digit may be omitted and is then added.');
-        $level = $string('Error correction, QR codes only. Higher levels survive more damage but hold less.', ['enum' => SvgRenderer::LEVELS, 'default' => 'M']);
+        $level = $string('Error correction. Higher levels survive more damage but hold less.', ['enum' => SvgRenderer::LEVELS, 'default' => 'M']);
 
         $cleaner = ['/ki-text-cleaner', 'KI-Text Cleaner'];
         $barcode = ['/ean-generator', 'EAN- und Barcode-Generator'];
@@ -142,14 +142,14 @@ final class ToolCatalog
             new Tool(
                 'barcode_create',
                 '/barcode',
-                'Creates a barcode or 2D code as SVG: EAN, UPC, ISBN, ITF-14, Code 128/39/93, Interleaved 2 of 5, Data Matrix, QR, PDF417 or Aztec. The number is returned in "text" and is not printed below the bars. It does not assign official GTINs; those come from GS1. GS1-128, GS1 DataMatrix, EAN-2, EAN-5 and add-ons are not available here. ' . $local->englishHint('/ean-generator'),
-                $object(['format' => $format, 'value' => $value, 'level' => $level], ['format', 'value']),
+                'Creates a barcode or 2D code as SVG: EAN, UPC, ISBN, ITF-14, Code 128/39/93, Interleaved 2 of 5, Data Matrix, PDF417 or Aztec. For QR codes use qr_create. The number is returned in "text" and is not printed below the bars. It does not assign official GTINs; those come from GS1. GS1-128, GS1 DataMatrix, EAN-2, EAN-5 and add-ons are not available here. ' . $local->englishHint('/ean-generator'),
+                $object(['format' => $format, 'value' => $value], ['format', 'value']),
                 null,
                 $barcode[0],
                 static function (array $in) use ($rules): array {
                     $code = $rules->prepare($in['format'], $in['value'], $in['addon'] ?? null);
 
-                    return ['svg' => (new SvgRenderer())->render($code['format'], $code['symbol'], $in['level'] ?? 'M'), 'text' => $code['text'], 'format' => $code['format'], 'check_digit_added' => $code['check_digit_added']];
+                    return ['svg' => (new SvgRenderer())->render($code['format'], $code['symbol']), 'text' => $code['text'], 'format' => $code['format'], 'check_digit_added' => $code['check_digit_added']];
                 },
                 $barcode[1],
                 ['format' => 'ean13', 'value' => '4006381333931'],

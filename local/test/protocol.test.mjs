@@ -86,3 +86,16 @@ test('SVG kommt als Text, PNG nur als Datei', async () => {
   await client.close();
   rmSync(folder, { recursive: true });
 });
+
+test('nur qr_create bietet QR-Codes an', async () => {
+  const client = start([]);
+  await client.initialize();
+  const tools = Object.fromEntries((await client.request('tools/list', {})).result.tools.map((tool) => [tool.name, tool]));
+  for (const name of ['barcode_validate', 'barcode_create']) {
+    const { format, level } = tools[name].inputSchema.properties;
+    assert.ok(!format.enum.includes('qrcode'), name);
+    assert.equal(level, undefined, name);
+  }
+  assert.match(tools.barcode_create.description, /use qr_create/);
+  await client.close();
+});

@@ -160,16 +160,6 @@
     "online": false
   },
   {
-    "id": "qrcode",
-    "label": "QR-Code",
-    "kind": "text",
-    "length": null,
-    "max": 500,
-    "matrix": true,
-    "example": "https://nordalux.de",
-    "online": true
-  },
-  {
     "id": "pdf417",
     "label": "PDF417",
     "kind": "text",
